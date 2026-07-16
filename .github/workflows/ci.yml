@@ -6,9 +6,9 @@ name: CI
 
 on:
   push:
-    branches: ["main","Renters_quote_MVP"]
+    branches: ["main","master","Renters_quote_MVP"]
   pull_request:
-    branches: ["main"]
+    branches: ["main","master"]
 
 jobs:
   display-assets:
