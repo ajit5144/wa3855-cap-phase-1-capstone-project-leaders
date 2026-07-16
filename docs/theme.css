@@ -108,9 +108,14 @@ body {
 }
 
 /* hide the testimonials until we get legal approval. Comment the below section or update display to content to show later */
+<<<<<<< HEAD
 /* 07/15/2026 got legal approval to display the testimonials . see story #17 for more details*/
 .testimonials{
     display:contents;
+=======
+.testimonials{
+    display: none;
+>>>>>>> a79924d (Day 2 : Commit 7 - With Inject Updates)
 }
 
 
